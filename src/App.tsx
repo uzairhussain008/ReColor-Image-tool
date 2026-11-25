@@ -7,6 +7,7 @@ import React, { useState, Suspense, lazy } from 'react';
 import { Navbar } from './components/Navbar';
 import { ImageEditor } from './components/ImageEditor/ImageEditor';
 import { DeferredSection } from './components/DeferredSection';
+import { SeoOverview } from './components/SeoOverview';
 import type { LegalModalType } from './components/LegalModals';
 import { SampleImageItem } from './types';
 
@@ -65,6 +66,8 @@ export default function App() {
           initialSample={selectedSample}
           onClearInitialSample={() => setSelectedSample(null)}
         />
+
+        <SeoOverview />
 
         {/* Deferred Sections: Loaded on viewport intersection to dramatically improve mobile Speed Index */}
         <DeferredSection sectionId="examples" fallback={<div className="h-96" />}>

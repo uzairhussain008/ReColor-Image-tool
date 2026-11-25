@@ -157,7 +157,7 @@ export const Hero: React.FC<HeroProps> = ({
                   >
                     <img
                       src={sample.thumbnailUrl || sample.url}
-                      alt={sample.title}
+                      alt={`${sample.title} – ${sample.category} sample photo for online recoloring`}
                       width={40}
                       height={40}
                       loading="lazy"
@@ -202,7 +202,7 @@ export const Hero: React.FC<HeroProps> = ({
                   />
                   <img
                     src={SAMPLE_IMAGES[0].url}
-                    alt="Recolored sample preview"
+                    alt="Recolored cobalt trench coat sample photo showing warm tone color adjustment"
                     width={688}
                     height={473}
                     fetchPriority="high"
@@ -226,7 +226,7 @@ export const Hero: React.FC<HeroProps> = ({
                   />
                   <img
                     src={SAMPLE_IMAGES[0].url}
-                    alt="Original sample preview"
+                    alt="Original cobalt trench coat sample photo before color editing"
                     width={688}
                     height={473}
                     loading="lazy"
