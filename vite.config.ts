@@ -1,15 +1,61 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
+import fs from 'fs';
 import { fileURLToPath } from 'url';
-import { defineConfig } from 'vite';
+import { defineConfig, Plugin } from 'vite';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-export default defineConfig(() => {
+const SUBPAGE_SLUGS = [
+  'duotone-photo-effect',
+  'private-image-color-changer',
+  'photo-color-tint',
+  'change-object-color-with-brush',
+  'product-color-preview',
+  'about',
+  'contact',
+  'privacy-policy',
+];
+
+function cleanUrlMpaPlugin(): Plugin {
+  const rewriteCleanRoutes = (req: { url?: string }, _res: unknown, next: () => void) => {
+    if (req.url) {
+      const [pathname, search] = req.url.split('?');
+      const normalized = pathname.replace(/\/+$/, '');
+      const slug = normalized.startsWith('/') ? normalized.slice(1) : normalized;
+      if (SUBPAGE_SLUGS.includes(slug)) {
+        const target = `/${slug}/index.html`;
+        if (fs.existsSync(path.resolve(__dirname, slug, 'index.html'))) {
+          req.url = search ? `${target}?${search}` : target;
+        }
+      }
+    }
+    next();
+  };
+
   return {
-    plugins: [react(), tailwindcss()],
+    name: 'clean-url-mpa-routing',
+    configureServer(server) {
+      server.middlewares.use(rewriteCleanRoutes);
+    },
+    configurePreviewServer(server) {
+      server.middlewares.use(rewriteCleanRoutes);
+    },
+  };
+}
+
+export default defineConfig(() => {
+  const rollupInputs: Record<string, string> = {
+    main: path.resolve(__dirname, 'index.html'),
+  };
+  for (const slug of SUBPAGE_SLUGS) {
+    rollupInputs[slug] = path.resolve(__dirname, slug, 'index.html');
+  }
+
+  return {
+    plugins: [cleanUrlMpaPlugin(), react(), tailwindcss()],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
@@ -22,6 +68,7 @@ export default defineConfig(() => {
       assetsInlineLimit: 4096, // Inline small SVG/icons under 4KB to save roundtrips
       chunkSizeWarningLimit: 1000,
       rollupOptions: {
+        input: rollupInputs,
         output: {
           manualChunks(id) {
             if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) {

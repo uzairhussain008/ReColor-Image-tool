@@ -8,6 +8,8 @@ import { Navbar } from './components/Navbar';
 import { ImageEditor } from './components/ImageEditor/ImageEditor';
 import { DeferredSection } from './components/DeferredSection';
 import { SeoOverview } from './components/SeoOverview';
+import { InfoPage } from './components/InfoPage';
+import { findSubpageByPath } from './data/pages';
 import type { LegalModalType } from './components/LegalModals';
 import { SampleImageItem } from './types';
 
@@ -40,6 +42,12 @@ const CookieConsent = lazy(() =>
 export default function App() {
   const [selectedSample, setSelectedSample] = useState<SampleImageItem | null>(null);
   const [activeLegalModal, setActiveLegalModal] = useState<LegalModalType>(null);
+
+  const matchedSubpage =
+    typeof window !== 'undefined' ? findSubpageByPath(window.location.pathname) : undefined;
+  if (matchedSubpage) {
+    return <InfoPage page={matchedSubpage} />;
+  }
 
   const handleScrollToEditor = () => {
     const el = document.getElementById('editor');

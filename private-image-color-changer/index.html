@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-559SKXDD"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Private Image Color Changer – Recolor Photos Locally</title>
+    <meta name="title" content="Private Image Color Changer – Recolor Photos Locally" />
+    <meta name="description" content="Use a 100% private image color changer in your browser. Recolor photos locally via HTML5 Canvas without uploading files or signing up. Start editing free now." />
+    <meta name="author" content="ReColor Image" />
+    <meta name="robots" content="index, follow" />
+    <meta name="google-site-verification" content="HXrzPrp6HDfzVRJFkBHW92hF-fEMq2hDAu4m3TFKTHk" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="canonical" href="https://recolorimage.ai.studio/private-image-color-changer" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://recolorimage.ai.studio/private-image-color-changer" />
+    <meta property="og:title" content="Private Image Color Changer – Recolor Photos Locally" />
+    <meta property="og:description" content="Use a 100% private image color changer in your browser. Recolor photos locally via HTML5 Canvas without uploading files or signing up. Start editing free now." />
+    <meta property="og:image" content="https://recolorimage.ai.studio/samples/cobalt-trench-coat.webp" />
+    <meta property="og:site_name" content="ReColor Image" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://recolorimage.ai.studio/private-image-color-changer" />
+    <meta name="twitter:title" content="Private Image Color Changer – Recolor Photos Locally" />
+    <meta name="twitter:description" content="Use a 100% private image color changer in your browser. Recolor photos locally via HTML5 Canvas without uploading files or signing up. Start editing free now." />
+    <meta name="twitter:image" content="https://recolorimage.ai.studio/samples/cobalt-trench-coat.webp" />
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://recolorimage.ai.studio/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Private Image Color Changer",
+      "item": "https://recolorimage.ai.studio/private-image-color-changer"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I know my photos are really processed without uploading?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ReColor Image has no image-upload backend endpoint. It reads local files in your browser using FileReader/Object URLs and manipulates pixel arrays directly via HTML5 Canvas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who benefits most from a browser-based private image color changer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Freelancers handling NDA client work, e-commerce teams testing unreleased catalog variants, and anyone editing personal or family photos who prefers keeping files on their own device."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to create an account or pay to remove watermarks?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no registration wall, no subscription, and zero watermarks on any exported PNG, JPG, or WEBP image."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does local processing support large high-resolution photos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. You can load images up to 25MB and export them at their full original pixel width and height."
+      }
+    }
+  ]
+}
+    </script>
+    <style>
+      body { margin: 0; background: #fafafa; color: #171717; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+      .pg-nav { background: #fff; border-bottom: 1px solid #e5e5e5; padding: 0 16px; }
+      .pg-nav-inner { max-width: 1280px; margin: 0 auto; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .pg-brand { font-weight: 800; font-size: 18px; text-decoration: none; color: #171717; }
+      .pg-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
+      .pg-links a { color: #525252; text-decoration: none; font-weight: 500; }
+      .pg-main { max-width: 896px; margin: 0 auto; padding: 40px 16px; }
+      .pg-main h1 { font-size: clamp(26px, 4vw, 36px); font-weight: 800; line-height: 1.15; margin: 12px 0 16px; }
+      .pg-main h2 { font-size: 20px; font-weight: 800; margin: 0 0 12px; }
+      .pg-main h3 { font-size: 15px; font-weight: 700; margin: 0 0 6px; }
+      .pg-main p { font-size: 14px; line-height: 1.65; color: #525252; margin: 0 0 12px; }
+      .pg-cta { display: inline-block; padding: 10px 18px; background: #171717; color: #fff; text-decoration: none; border-radius: 10px; font-size: 13px; font-weight: 600; margin: 8px 0 24px; }
+      .pg-card { background: #fff; border: 1px solid #e5e5e5; border-radius: 16px; padding: 24px; margin-bottom: 24px; }
+      .pg-subcard { background: #fafafa; border: 1px solid #e5e5e5; border-radius: 12px; padding: 16px; }
+      .pg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+      .pg-stack { display: grid; gap: 12px; }
+      .pg-link { display: block; text-decoration: none; color: inherit; }
+      .pg-footer { background: #fff; border-top: 1px solid #e5e5e5; padding: 32px 16px; font-size: 12px; color: #525252; }
+      .pg-footer-inner { max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; }
+      .pg-footer a { color: #525252; text-decoration: none; margin-right: 12px; }
+    </style>
+  </head>
+  <body class="bg-neutral-50 text-neutral-900 antialiased selection:bg-neutral-900 selection:text-white">
+    <div id="root">
+      <header class="pg-nav">
+        <div class="pg-nav-inner">
+          <a class="pg-brand" href="/">ReColor Image</a>
+          <nav class="pg-links" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/duotone-photo-effect">Duotone Photo Effect</a>
+            <a href="/private-image-color-changer">Private Color Changer</a>
+            <a href="/photo-color-tint">Photo Color Tint</a>
+            <a href="/change-object-color-with-brush">Object Color Brush</a>
+            <a href="/product-color-preview">Product Color Preview</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/privacy-policy">Privacy Policy</a>
+          </nav>
+        </div>
+      </header>
+      <main class="pg-main">
+        <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span>Private Image Color Changer</span></nav>
+        <h1>Private Image Color Changer – Recolor Photos Without Uploading</h1>
+        
+        <p>Most online photo editors send your files to a remote cloud server before you can even move a slider. When you are working with unreleased client concepts, family portraits, medical or legal visuals, or personal photography, uploading files to unknown servers creates unnecessary privacy risks.</p>
+        <p>ReColor Image is built as a strictly browser-based image color changer. Every preset, slider adjustment, duotone wash, and manual brush stroke runs directly inside your browser memory through the HTML5 Canvas API. Because there is no server upload queue, you can recolor images without uploading a single byte of your photo, with zero sign-up and zero watermarks.</p>
+        <div>
+          <a class="pg-cta" href="/#editor">Launch Private Editor Now</a>
+          
+        </div>
+        
+        <section class="pg-card">
+          <h2>Step-by-Step Guide</h2>
+          <div class="pg-grid">
+            
+              <div class="pg-subcard">
+                <h3>1. Select a Photo Directly From Your Device</h3>
+                <p>Click Browse Photo from Device or drag a JPG, PNG, or WEBP file into the homepage editor. Your browser reads the file locally via an object URL without sending it across the network.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>2. Apply Color Edits Locally in Memory</h3>
+                <p>Test 10 instant presets, adjust Brightness, Contrast, Saturation, Hue, Temperature, and Tint, apply a duotone mapping, or paint selective accents manually with the brush.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>3. Review Before and After Side by Side</h3>
+                <p>Use the Split Slider or Side by Side workspace views to inspect fine details at up to 250% zoom while the original image stays untouched.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>4. Save Straight Back to Your Disk</h3>
+                <p>Click Download HD or use the Export tab to render a full-resolution PNG, JPG, or WEBP file directly from an offscreen browser canvas to your Downloads folder.</p>
+              </div>
+          </div>
+        </section>
+        
+        <section class="pg-card">
+          <h2>Practical Tips for Cleaner Results</h2>
+          <div class="pg-grid">
+            
+              <div class="pg-subcard">
+                <h3>Ideal for Client &amp; NDA Drafts</h3>
+                <p>Designers and agencies reviewing confidential packaging or product photography can preview quick color shifts without violating client upload policies.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>Works Fast Even on Slow Connections</h3>
+                <p>Once the webpage loads, editing and full-resolution exporting happen on your device CPU rather than waiting on multi-megabyte upload and download round-trips.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>Transparent PNGs Stay Transparent</h3>
+                <p>Local pixel-buffer processing preserves original alpha channels when you export back to PNG, making it safe for logos, UI assets, and cutout graphics.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>Keep Original Files Untouched</h3>
+                <p>Edits are completely non-destructive until you click download, and the Reset All Edits button restores the unmodified source view immediately.</p>
+              </div>
+          </div>
+        </section>
+        
+        <section class="pg-card">
+          <h2>Frequently Asked Questions</h2>
+          <div class="pg-stack">
+            
+              <div class="pg-subcard">
+                <h3>How do I know my photos are really processed without uploading?</h3>
+                <p>ReColor Image has no image-upload backend endpoint. It reads local files in your browser using FileReader/Object URLs and manipulates pixel arrays directly via HTML5 Canvas.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>Who benefits most from a browser-based private image color changer?</h3>
+                <p>Freelancers handling NDA client work, e-commerce teams testing unreleased catalog variants, and anyone editing personal or family photos who prefers keeping files on their own device.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>Do I need to create an account or pay to remove watermarks?</h3>
+                <p>No. There is no registration wall, no subscription, and zero watermarks on any exported PNG, JPG, or WEBP image.</p>
+              </div>
+              <div class="pg-subcard">
+                <h3>Does local processing support large high-resolution photos?</h3>
+                <p>Yes. You can load images up to 25MB and export them at their full original pixel width and height.</p>
+              </div>
+          </div>
+        </section>
+        
+        
+        <section class="pg-related">
+          <h2>Related Pages</h2>
+          <div class="pg-grid">
+            
+              <a class="pg-card pg-link" href="/change-object-color-with-brush">
+                <strong>Selective Color Brush</strong>
+                <p>Recolor part of a photo manually using our selective color brush. Control brush size, opacity, and undo strokes privately in your browser. Try it now.</p>
+              </a>
+              <a class="pg-card pg-link" href="/product-color-preview">
+                <strong>Product Color Preview</strong>
+                <p>Preview product color variations in photos online in seconds. Test quick colorways for apparel, gear, and decor privately in your browser. Try a photo now.</p>
+              </a>
+          </div>
+        </section>
+      </main>
+      <footer class="pg-footer">
+        <div class="pg-footer-inner">
+          <div>© 2026 ReColor Image</div>
+          <div>
+            <a href="/">Home</a>
+            <a href="/duotone-photo-effect">Duotone Photo Effect</a>
+            <a href="/private-image-color-changer">Private Color Changer</a>
+            <a href="/photo-color-tint">Photo Color Tint</a>
+            <a href="/change-object-color-with-brush">Object Color Brush</a>
+            <a href="/product-color-preview">Product Color Preview</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/privacy-policy">Privacy Policy</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/pageEntry.tsx"></script>
+  </body>
+</html>

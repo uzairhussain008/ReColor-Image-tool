@@ -77,9 +77,13 @@ export const Hero: React.FC<HeroProps> = ({
               <span>Runs in Your Browser</span>
             </div>
 
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-neutral-900 leading-[1.12] mb-3 text-balance">
-              Bring New Life to Your Images
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-neutral-900 leading-[1.12] mb-2 text-balance">
+              Recolor Images Online – Free, Private &amp; No Sign-Up
             </h1>
+
+            <p className="text-lg sm:text-xl font-bold text-neutral-800 mb-2.5">
+              Bring New Life to Your Images
+            </p>
 
             <p className="text-sm sm:text-base text-neutral-600 max-w-2xl mb-6 leading-relaxed">
               Convert, recolor, and transform your photos instantly. Apply studio color styles,

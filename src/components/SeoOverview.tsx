@@ -207,6 +207,73 @@ export const SeoOverview: React.FC = () => {
             ))}
           </div>
         </div>
+
+        {/* Popular Tools */}
+        <div>
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-neutral-900 tracking-tight">
+            Popular Tools
+          </h2>
+          <p className="text-sm sm:text-base text-neutral-600 mt-2 max-w-3xl leading-relaxed">
+            Explore dedicated guides and workflows for specific color effects, selective brush painting, and private browser editing.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-6">
+            <a
+              href="/duotone-photo-effect"
+              className="rounded-2xl border border-neutral-200/90 bg-neutral-50/70 hover:border-neutral-900 p-5 transition-colors block"
+            >
+              <h3 className="text-sm sm:text-base font-bold text-neutral-900 mb-1">
+                Duotone Photo Effect
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Map shadows and highlights to two custom colors for poster and album cover looks.
+              </p>
+            </a>
+            <a
+              href="/private-image-color-changer"
+              className="rounded-2xl border border-neutral-200/90 bg-neutral-50/70 hover:border-neutral-900 p-5 transition-colors block"
+            >
+              <h3 className="text-sm sm:text-base font-bold text-neutral-900 mb-1">
+                Private Image Color Changer
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Recolor photos locally via HTML5 Canvas without uploading files to any server.
+              </p>
+            </a>
+            <a
+              href="/photo-color-tint"
+              className="rounded-2xl border border-neutral-200/90 bg-neutral-50/70 hover:border-neutral-900 p-5 transition-colors block"
+            >
+              <h3 className="text-sm sm:text-base font-bold text-neutral-900 mb-1">
+                Photo Color Tint
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Layer presets, hue and temperature sliders, and blend-mode color overlays free.
+              </p>
+            </a>
+            <a
+              href="/change-object-color-with-brush"
+              className="rounded-2xl border border-neutral-200/90 bg-neutral-50/70 hover:border-neutral-900 p-5 transition-colors block"
+            >
+              <h3 className="text-sm sm:text-base font-bold text-neutral-900 mb-1">
+                Change Object Color with Brush
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Paint targeted areas manually with adjustable brush size, opacity, and undo controls.
+              </p>
+            </a>
+            <a
+              href="/product-color-preview"
+              className="rounded-2xl border border-neutral-200/90 bg-neutral-50/70 hover:border-neutral-900 p-5 transition-colors block"
+            >
+              <h3 className="text-sm sm:text-base font-bold text-neutral-900 mb-1">
+                Product Color Preview
+              </h3>
+              <p className="text-xs sm:text-sm text-neutral-600 leading-relaxed">
+                Test fast colorway variations for apparel, gear, and decor right in your browser.
+              </p>
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );
