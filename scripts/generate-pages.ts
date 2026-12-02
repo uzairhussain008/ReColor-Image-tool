@@ -157,7 +157,7 @@ function renderSubpageHtml(page: ToolOrTrustPage): string {
   return `<!doctype html>
 <html lang="en">
   <head>
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-559SKXDD"></script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W6BS9ZGB"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
