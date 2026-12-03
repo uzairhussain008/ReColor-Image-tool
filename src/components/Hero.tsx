@@ -88,6 +88,7 @@ export const Hero: React.FC<HeroProps> = ({
             <p className="text-sm sm:text-base text-neutral-600 max-w-2xl mb-6 leading-relaxed">
               Convert, recolor, and transform your photos instantly. Apply studio color styles,
               fine-tune color tones, or paint specific parts with an easy brush—100% privately on your device.
+              You can recolor (or recolour) any picture or photo directly in your browser.
             </p>
 
             {/* Error Message if any */}

@@ -283,6 +283,12 @@ function main() {
   }
 
   // Update public/sitemap.xml with Home + all 8 pages
+  const UPDATED_2026_12_04 = new Set([
+    `${SITE_ORIGIN}/`,
+    `${SITE_ORIGIN}/photo-color-tint`,
+    `${SITE_ORIGIN}/private-image-color-changer`,
+  ]);
+
   const urls = [
     { loc: `${SITE_ORIGIN}/`, changefreq: 'weekly', priority: '1.0' },
     ...TOOL_PAGES.map((p) => ({ loc: p.canonical, changefreq: 'monthly', priority: '0.8' })),
@@ -295,7 +301,7 @@ ${urls
   .map(
     (u) => `  <url>
     <loc>${u.loc}</loc>
-    <lastmod>${TODAY}</lastmod>
+    <lastmod>${UPDATED_2026_12_04.has(u.loc) ? '2026-12-04' : TODAY}</lastmod>
     <changefreq>${u.changefreq}</changefreq>
     <priority>${u.priority}</priority>
   </url>`

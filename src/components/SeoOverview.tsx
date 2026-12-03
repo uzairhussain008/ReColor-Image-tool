@@ -103,6 +103,21 @@ const QUICK_FAQS = [
     answer:
       'No. Every photo you export is 100% clean and watermark-free at full original resolution.',
   },
+  {
+    question: 'Is ReColor Image an AI image recolor tool?',
+    answer:
+      'No, it is not generative AI. ReColor Image uses color-mapping tools—studio presets, duotone, hue and temperature sliders, and selective brush tint—that run in your browser, so you control exactly how colors change and nothing is uploaded.',
+  },
+  {
+    question: 'Is there a free trial, or do I need to pay?',
+    answer:
+      'No trial or payment is needed. ReColor Image is completely free to use, with no sign-up and no watermark.',
+  },
+  {
+    question: "Can I recolor a picture or photo online? Is 'recolour' the same thing?",
+    answer:
+      'Yes, both spellings mean the same thing here; it works on any photo or pic in JPG, PNG, or WEBP.',
+  },
 ];
 
 export const SeoOverview: React.FC = () => {

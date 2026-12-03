@@ -142,7 +142,7 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
     ctaLabel: 'Launch Private Editor Now',
     intro: [
       'Most online photo editors send your files to a remote cloud server before you can even move a slider. When you are working with unreleased client concepts, family portraits, medical or legal visuals, or personal photography, uploading files to unknown servers creates unnecessary privacy risks.',
-      'ReColor Image is built as a strictly browser-based image color changer. Every preset, slider adjustment, duotone wash, and manual brush stroke runs directly inside your browser memory through the HTML5 Canvas API. Because there is no server upload queue, you can recolor images without uploading a single byte of your photo, with zero sign-up and zero watermarks.',
+      'ReColor Image is built as a strictly browser-based image color changer. Every preset, slider adjustment, duotone wash, and manual brush stroke runs directly inside your browser memory through the HTML5 Canvas API. Because there is no server upload queue, you can recolor images without uploading a single byte of your photo, with zero sign-up and zero watermarks. You can recolor (or recolour) a picture or photo privately right on your own device in seconds.',
     ],
     steps: [
       {
@@ -226,7 +226,7 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
     ctaLabel: 'Add a Color Tint in Editor',
     intro: [
       'Adding a subtle color tint or chromatic wash is one of the quickest ways to rescue flat daylight lighting, unify mismatched photos in a blog post, or give a modern image a cohesive film mood. Instead of wrestling with multi-layer desktop suites, you can add a color overlay to a photo right in your browser.',
-      'ReColor Image combines one-click studio presets, precision Hue, Temperature, and Tint sliders, and a dedicated Color Tint & Wash panel with five blend modes—Color, Overlay, Multiply, Screen, and Soft Light. Every tweak updates immediately in a live split-screen preview with no sign-up and no server uploads.',
+      'ReColor Image combines one-click studio presets, precision Hue, Temperature, and Tint sliders, and a dedicated Color Tint & Wash panel with five blend modes—Color, Overlay, Multiply, Screen, and Soft Light. Every tweak updates immediately in a live split-screen preview with no sign-up and no server uploads. You can recolor (or recolour) a picture or photo in seconds without leaving your browser.',
     ],
     steps: [
       {
