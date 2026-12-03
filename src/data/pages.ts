@@ -558,15 +558,15 @@ export const TRUST_PAGES: ToolOrTrustPage[] = [
     breadcrumbName: 'Privacy Policy',
     ctaLabel: 'Return to Image Editor',
     contactEmail: 'recolorimage.support@gmail.com',
-    lastUpdated: 'November 27, 2026',
+    lastUpdated: 'December 3, 2026',
     intro: [
-      'Your privacy matters. This Privacy Policy explains in plain language how ReColor Image handles uploaded photos, browser preferences, cookies, analytics, and third-party advertising services.',
+      'Your privacy matters. This Privacy Policy explains in plain language how ReColor Image handles your photos, browser storage, cookies, analytics via Google Tag Manager and Google Analytics, and third-party advertising services.',
     ],
     sections: [
       {
         heading: '1. Photos Are Processed Locally — Never Uploaded',
         paragraphs: [
-          'When you select or drag an image into ReColor Image, your browser reads the file locally in memory using the HTML5 Canvas API. Your photos are not uploaded to, stored on, or viewed by our servers.',
+          'When you select or drag an image into ReColor Image, your browser reads the file locally in memory using the HTML5 Canvas API. Your photos are processed locally in your browser and are never uploaded to, stored on, or viewed by our servers.',
           'We do not extract or store facial biometric data, personal photo metadata, or edited exports.',
         ],
       },
@@ -574,27 +574,27 @@ export const TRUST_PAGES: ToolOrTrustPage[] = [
         heading: '2. Information We Collect (And Do Not Collect)',
         paragraphs: [
           'ReColor Image does not require sign-up or accounts, so we do not collect your name, password, or payment information.',
-          'Like standard websites, our hosting infrastructure and measurement tools may process limited technical request data (such as page URL visited, browser type, device viewport category, or anonymized aggregate traffic statistics) to keep the site reliable and measure usage.',
+          'We use Google Tag Manager and Google Analytics to understand overall site traffic and improve performance. These tools may use cookies and collect anonymous usage data such as pages visited, browser and device type, session duration, and approximate location (such as city or country level).',
         ],
       },
       {
         heading: '3. Cookies and Local Browser Storage',
         paragraphs: [
           'ReColor Image may save lightweight preferences in your browser’s localStorage (such as remembering your cookie consent choice) so you are not asked repeatedly.',
-          'Third-party analytics or advertising scripts loaded on the site may set or read cookies according to their own privacy notices and your browser settings.',
+          'Google Analytics (loaded through Google Tag Manager) and third-party advertising scripts on the site may set or read cookies in accordance with their own privacy notices and your browser settings.',
         ],
       },
       {
         heading: '4. Third-Party Services & Advertising',
         paragraphs: [
-          'We use Google Search Console to monitor search indexing health and Google Tag Manager to manage measurement tags. To keep ReColor Image free, the site also integrates third-party advertising scripts and may use advertising networks such as Google AdSense or similar display/popunder ad partners.',
-          'These third-party providers may use cookies or device identifiers to deliver, cap, or measure advertisements in accordance with their own privacy policies.',
+          'We use Google Search Console to monitor search indexing health, Google Tag Manager to manage measurement tags, and Google Analytics to review aggregated usage trends. To keep ReColor Image free, the site also integrates third-party advertising scripts and may use advertising networks such as Google AdSense or similar display/popunder ad partners.',
+          'These third-party providers may use cookies or device identifiers to measure traffic or deliver and cap advertisements in accordance with their own privacy policies.',
         ],
       },
       {
         heading: '5. Your Choices and Rights',
         paragraphs: [
-          'You can clear site cookies and localStorage at any time through your web browser settings, block third-party cookies, or manage personalized ad preferences directly through Google Ads Settings or industry opt-out pages.',
+          'You can clear site cookies and localStorage at any time through your web browser settings, block third-party cookies, use Google’s Analytics opt-out browser add-on, or manage personalized ad preferences directly through Google Ads Settings or industry opt-out pages.',
           'Depending on where you live (such as the EEA, UK, or California), you may also have rights to request information about or deletion of any personal data handled by third-party partners. Contact us anytime at recolorimage.support@gmail.com with questions.',
         ],
       },
