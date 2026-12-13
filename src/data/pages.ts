@@ -558,9 +558,9 @@ export const TRUST_PAGES: ToolOrTrustPage[] = [
     breadcrumbName: 'Privacy Policy',
     ctaLabel: 'Return to Image Editor',
     contactEmail: 'recolorimage.support@gmail.com',
-    lastUpdated: 'December 3, 2026',
+    lastUpdated: 'December 13, 2026',
     intro: [
-      'Your privacy matters. This Privacy Policy explains in plain language how ReColor Image handles your photos, browser storage, cookies, analytics via Google Tag Manager and Google Analytics, and third-party advertising services.',
+      'Your privacy matters. This Privacy Policy explains in plain language how ReColor Image handles your photos, browser storage, cookies, analytics via Google Tag Manager and Google Analytics, and third-party display banner advertising.',
     ],
     sections: [
       {
@@ -581,14 +581,13 @@ export const TRUST_PAGES: ToolOrTrustPage[] = [
         heading: '3. Cookies and Local Browser Storage',
         paragraphs: [
           'ReColor Image may save lightweight preferences in your browser’s localStorage (such as remembering your cookie consent choice) so you are not asked repeatedly.',
-          'Google Analytics (loaded through Google Tag Manager) and third-party advertising scripts on the site may set or read cookies in accordance with their own privacy notices and your browser settings.',
+          'Google Analytics (loaded through Google Tag Manager) and third-party display banner ads on the site may set or read cookies in accordance with their own privacy notices and your browser settings.',
         ],
       },
       {
-        heading: '4. Third-Party Services & Advertising',
+        heading: '4. Third-Party Services & Display Banner Ads',
         paragraphs: [
-          'We use Google Search Console to monitor search indexing health, Google Tag Manager to manage measurement tags, and Google Analytics to review aggregated usage trends. To keep ReColor Image free, the site also integrates third-party advertising scripts and may use advertising networks such as Google AdSense or similar display/popunder ad partners.',
-          'These third-party providers may use cookies or device identifiers to measure traffic or deliver and cap advertisements in accordance with their own privacy policies.',
+          'We use Google Search Console to monitor search indexing health, Google Tag Manager to manage measurement tags, and Google Analytics to review aggregated usage trends. To keep ReColor Image free, the site shows third-party display banner ads from Adsterra, which may use cookies to deliver and measure banner advertisements in accordance with its own privacy policy.',
         ],
       },
       {
