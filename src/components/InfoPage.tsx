@@ -180,28 +180,46 @@ export const InfoPage: React.FC<InfoPageProps> = ({ page }) => {
             </div>
           </div>
 
-          {/* Related Pages */}
+          {/* Related Tools / Related Pages */}
           {relatedPages.length > 0 && (
             <section className="space-y-4">
               <h2 className="text-lg sm:text-xl font-extrabold text-neutral-900 tracking-tight">
-                Related Pages
+                {page.kind === 'tool' ? 'Related Tools' : 'Related Pages'}
               </h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {relatedPages.map((rel) => (
-                  <a
+                  <div
                     key={rel.path}
-                    href={rel.path}
-                    className="group bg-white rounded-2xl border border-neutral-200 hover:border-neutral-900 p-5 flex items-center justify-between gap-3 transition-all shadow-2xs"
+                    className="bg-white rounded-2xl border border-neutral-200 hover:border-neutral-900 p-5 flex items-center justify-between gap-3 transition-all shadow-2xs"
                   >
                     <div>
-                      <div className="text-sm font-bold text-neutral-900 group-hover:text-sky-700 transition-colors">
-                        {rel.breadcrumbName}
-                      </div>
+                      <a
+                        href={rel.path}
+                        className="text-sm font-bold text-neutral-900 hover:text-sky-700 transition-colors"
+                      >
+                        {rel.anchorLabel || rel.breadcrumbName}
+                      </a>
                       <p className="text-xs text-neutral-500 mt-1 line-clamp-2">{rel.description}</p>
                     </div>
-                    <ArrowRight className="w-4 h-4 text-neutral-400 group-hover:text-neutral-900 shrink-0" />
-                  </a>
+                    <ArrowRight className="w-4 h-4 text-neutral-400 shrink-0" />
+                  </div>
                 ))}
+                {page.kind === 'tool' && (
+                  <div className="bg-white rounded-2xl border border-neutral-200 hover:border-neutral-900 p-5 flex items-center justify-between gap-3 transition-all shadow-2xs">
+                    <div>
+                      <a
+                        href="/"
+                        className="text-sm font-bold text-neutral-900 hover:text-sky-700 transition-colors"
+                      >
+                        Recolor image online free
+                      </a>
+                      <p className="text-xs text-neutral-500 mt-1 line-clamp-2">
+                        Return to the main browser workspace with presets, sliders, duotone, and brush tools.
+                      </p>
+                    </div>
+                    <ArrowRight className="w-4 h-4 text-neutral-400 shrink-0" />
+                  </div>
+                )}
               </div>
             </section>
           )}

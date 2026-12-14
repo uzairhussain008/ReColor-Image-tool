@@ -9,6 +9,7 @@ import { ImageEditor } from './components/ImageEditor/ImageEditor';
 import { DeferredSection } from './components/DeferredSection';
 import { SeoOverview } from './components/SeoOverview';
 import { InfoPage } from './components/InfoPage';
+import { Footer } from './components/Footer';
 import { findSubpageByPath } from './data/pages';
 import type { LegalModalType } from './components/LegalModals';
 import { SampleImageItem } from './types';
@@ -28,9 +29,6 @@ const UseCases = lazy(() =>
 );
 const FAQ = lazy(() =>
   import('./components/FAQ').then((m) => ({ default: m.FAQ }))
-);
-const Footer = lazy(() =>
-  import('./components/Footer').then((m) => ({ default: m.Footer }))
 );
 const LegalModals = lazy(() =>
   import('./components/LegalModals').then((m) => ({ default: m.LegalModals }))
@@ -109,11 +107,11 @@ export default function App() {
         </DeferredSection>
       </main>
 
-      <DeferredSection fallback={<div className="h-64" />}>
-        <Suspense fallback={null}>
-          {/* Section 7: Footer */}
-          <Footer onOpenLegal={(type) => setActiveLegalModal(type)} />
+      {/* Section 7: Footer */}
+      <Footer onOpenLegal={(type) => setActiveLegalModal(type)} />
 
+      <DeferredSection fallback={null}>
+        <Suspense fallback={null}>
           {/* Legal & Contact Modals */}
           <LegalModals
             activeModal={activeLegalModal}

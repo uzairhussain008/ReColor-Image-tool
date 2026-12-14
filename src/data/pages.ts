@@ -23,6 +23,7 @@ export interface ToolOrTrustPage {
   path: string;
   kind: 'tool' | 'trust';
   navLabel: string;
+  anchorLabel?: string;
   title: string; // < 60 chars
   description: string; // 150-160 chars with CTA
   canonical: string;
@@ -49,6 +50,7 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
     path: '/duotone-photo-effect',
     kind: 'tool',
     navLabel: 'Duotone Photo Effect',
+    anchorLabel: 'Duotone Photo Effect Maker',
     title: 'Duotone Photo Effect Online – Free Duotone Image Maker',
     description:
       'Create a bold duotone photo effect online by mapping shadows and highlights to two custom colors. Free, private, no sign-up required. Try the duotone maker now.',
@@ -126,13 +128,14 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
           'You can save your finished artwork at its original pixel dimensions in PNG, JPG, or WEBP format.',
       },
     ],
-    relatedPaths: ['/photo-color-tint', '/private-image-color-changer'],
+    relatedPaths: ['/photo-color-tint', '/private-image-color-changer', '/product-color-preview'],
   },
   {
     slug: 'private-image-color-changer',
     path: '/private-image-color-changer',
     kind: 'tool',
     navLabel: 'Private Color Changer',
+    anchorLabel: 'Private Image Color Changer',
     title: 'Private Image Color Changer – Recolor Photos Locally',
     description:
       'Use a 100% private image color changer in your browser. Recolor photos locally via HTML5 Canvas without uploading files or signing up. Start editing free now.',
@@ -210,13 +213,14 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
           'Yes. You can load images up to 25MB and export them at their full original pixel width and height.',
       },
     ],
-    relatedPaths: ['/change-object-color-with-brush', '/product-color-preview'],
+    relatedPaths: ['/change-object-color-with-brush', '/product-color-preview', '/photo-color-tint'],
   },
   {
     slug: 'photo-color-tint',
     path: '/photo-color-tint',
     kind: 'tool',
     navLabel: 'Photo Color Tint',
+    anchorLabel: 'Add Color Tint to Photo',
     title: 'Add Color Tint to Photo Online Free – Color Overlay Tool',
     description:
       'Add a custom color tint or overlay to any photo online free. Adjust hue, temperature, presets, and blend modes privately in your browser. Try it on a photo now.',
@@ -294,13 +298,14 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
           'Yes. All color calculations happen locally in your browser using HTML5 Canvas, so your images stay on your device.',
       },
     ],
-    relatedPaths: ['/duotone-photo-effect', '/product-color-preview'],
+    relatedPaths: ['/duotone-photo-effect', '/product-color-preview', '/change-object-color-with-brush'],
   },
   {
     slug: 'change-object-color-with-brush',
     path: '/change-object-color-with-brush',
     kind: 'tool',
     navLabel: 'Object Color Brush',
+    anchorLabel: 'Change Object Color with Brush',
     title: 'Change Object Color with Brush – Selective Photo Tint',
     description:
       'Recolor part of a photo manually using our selective color brush. Control brush size, opacity, and undo strokes privately in your browser. Try it now.',
@@ -378,13 +383,14 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
           'No. Brush strokes and full-resolution exports are rendered entirely inside your browser with zero uploads and no watermarks.',
       },
     ],
-    relatedPaths: ['/product-color-preview', '/private-image-color-changer'],
+    relatedPaths: ['/product-color-preview', '/private-image-color-changer', '/photo-color-tint'],
   },
   {
     slug: 'product-color-preview',
     path: '/product-color-preview',
     kind: 'tool',
     navLabel: 'Product Color Preview',
+    anchorLabel: 'Preview Product Colors Online',
     title: 'Preview Product Colors Online – Fast Colorway Mockups',
     description:
       'Preview product color variations in photos online in seconds. Test quick colorways for apparel, gear, and decor privately in your browser. Try a photo now.',
@@ -462,7 +468,7 @@ export const TOOL_PAGES: ToolOrTrustPage[] = [
           'Yes. All editing runs locally in your browser via HTML5 Canvas, so unreleased prototypes or catalog photos are never uploaded to any server.',
       },
     ],
-    relatedPaths: ['/change-object-color-with-brush', '/photo-color-tint'],
+    relatedPaths: ['/change-object-color-with-brush', '/photo-color-tint', '/duotone-photo-effect'],
   },
 ];
 

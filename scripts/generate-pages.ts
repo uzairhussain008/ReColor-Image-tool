@@ -139,17 +139,25 @@ function renderSubpageHtml(page: ToolOrTrustPage): string {
     relatedPages.length > 0
       ? `
         <section class="pg-related">
-          <h2>Related Pages</h2>
+          <h2>${page.kind === 'tool' ? 'Related Tools' : 'Related Pages'}</h2>
           <div class="pg-grid">
             ${relatedPages
               .map(
                 (rel) => `
-              <a class="pg-card pg-link" href="${escapeHtml(rel.path)}">
-                <strong>${escapeHtml(rel.breadcrumbName)}</strong>
+              <div class="pg-card">
+                <a class="pg-link" href="${escapeHtml(rel.path)}"><strong>${escapeHtml(rel.anchorLabel || rel.breadcrumbName)}</strong></a>
                 <p>${escapeHtml(rel.description)}</p>
-              </a>`
+              </div>`
               )
-              .join('')}
+              .join('')}${
+                page.kind === 'tool'
+                  ? `
+              <div class="pg-card">
+                <a class="pg-link" href="/"><strong>Recolor image online free</strong></a>
+                <p>Return to the main browser workspace with presets, sliders, duotone, and brush tools.</p>
+              </div>`
+                  : ''
+              }
           </div>
         </section>`
       : '';
@@ -283,10 +291,9 @@ function main() {
   }
 
   // Update public/sitemap.xml with Home + all 8 pages
-  const UPDATED_2026_12_04 = new Set([
+  const UPDATED_2026_12_14 = new Set([
     `${SITE_ORIGIN}/`,
-    `${SITE_ORIGIN}/photo-color-tint`,
-    `${SITE_ORIGIN}/private-image-color-changer`,
+    ...TOOL_PAGES.map((p) => p.canonical),
   ]);
 
   const urls = [
@@ -301,7 +308,7 @@ ${urls
   .map(
     (u) => `  <url>
     <loc>${u.loc}</loc>
-    <lastmod>${UPDATED_2026_12_04.has(u.loc) ? '2026-12-04' : TODAY}</lastmod>
+    <lastmod>${UPDATED_2026_12_14.has(u.loc) ? '2026-12-14' : TODAY}</lastmod>
     <changefreq>${u.changefreq}</changefreq>
     <priority>${u.priority}</priority>
   </url>`
